@@ -1,0 +1,80 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\asus\Desktop\pmi-inspired-fpga-demodulator\sim
+Espectral_stokes_demod
+Z1 w1785369024
+Z2 DPx4 ieee 11 numeric_std 0 22 O3PF8EB`?j9=z7KT`fn941
+Z3 DPx3 std 6 textio 0 22 5>J:;AW>W0[[dW0I6EN1Q0
+Z4 DPx4 ieee 14 std_logic_1164 0 22 5=aWaoGZSMWIcH0i^f`XF1
+Z5 dC:\Users\asus\Desktop\pmi-inspired-fpga-demodulator\sim
+Z6 8../src/spectral_stokes_demod.vhd
+Z7 F../src/spectral_stokes_demod.vhd
+l0
+L9
+VBbn@S6RXR684MP>1aBzEN2
+Z8 OV;C;10.1d;51
+32
+Z9 !s108 1785369146.011000
+Z10 !s90 -reportprogress|300|../src/spectral_stokes_demod.vhd|
+Z11 !s107 ../src/spectral_stokes_demod.vhd|
+o-O0
+Z12 tExplicit 1
+!s100 O75c?UMj@7c6kb1bomLcH1
+!i10b 1
+Artl
+R2
+R3
+R4
+Z13 DEx4 work 21 spectral_stokes_demod 0 22 Bbn@S6RXR684MP>1aBzEN2
+l34
+L30
+VclBLBDhJAl9mWo^_kz:PO2
+R8
+32
+R9
+R10
+R11
+o-O0
+R12
+!s100 Ccmd<GAfAKngRmY0OC41o1
+!i10b 1
+Etb_spectral_stokes_demod
+Z14 w1785369025
+R2
+R3
+R4
+R5
+Z15 8tb_spectral_stokes_demod.vhd
+Z16 Ftb_spectral_stokes_demod.vhd
+l0
+L5
+VXUT:[[Q[lAfNYe]K5ik7_3
+!s100 l1f5WF15N^mBTYP4YThH`0
+R8
+32
+!i10b 1
+Z17 !s108 1785369146.176000
+Z18 !s90 -reportprogress|300|tb_spectral_stokes_demod.vhd|
+Z19 !s107 tb_spectral_stokes_demod.vhd|
+o-O0
+R12
+Asim
+R13
+R2
+R3
+R4
+DEx4 work 24 tb_spectral_stokes_demod 0 22 XUT:[[Q[lAfNYe]K5ik7_3
+l53
+L8
+Vjc`7Z9hSU;zbX<61X[8:c3
+!s100 2?<^?L`OBUi]z=5CTbXen1
+R8
+32
+!i10b 1
+R17
+R18
+R19
+o-O0
+R12
